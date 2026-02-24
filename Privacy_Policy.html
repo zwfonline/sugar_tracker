@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 · 你得糖尿病了吗？ · Sugar Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #673ab7, #512da8);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .lang-btn {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+        
+        .lang-btn.active {
+            background: white;
+            color: #673ab7;
+            font-weight: 500;
+        }
+        
+        .lang-btn:hover {
+            background: rgba(255,255,255,0.3);
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section h2 {
+            color: #673ab7;
+            font-size: 20px;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .section h3 {
+            color: #333;
+            font-size: 16px;
+            margin: 15px 0 8px;
+            font-weight: 600;
+        }
+        
+        .section p {
+            margin-bottom: 12px;
+            color: #555;
+        }
+        
+        .section ul {
+            margin: 10px 0 15px 25px;
+            color: #555;
+        }
+        
+        .section li {
+            margin-bottom: 6px;
+        }
+        
+        .highlight {
+            background: #f9f5ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #673ab7;
+            margin: 15px 0;
+        }
+        
+        .footer {
+            background: #f9f9f9;
+            padding: 25px 40px;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .footer a {
+            color: #673ab7;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .badge {
+            background: #e8f5e8;
+            color: #2e7d32;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            display: inline-block;
+            margin-right: 8px;
+        }
+        
+        @media (max-width: 600px) {
+            .header h1 { font-size: 22px; }
+            .content { padding: 25px; }
+        }
+        
+        .lang-zh, .lang-en {
+            transition: opacity 0.3s;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .last-updated {
+            color: #999;
+            font-size: 14px;
+            text-align: right;
+            margin-top: 30px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>隐私政策 · Privacy Policy</h1>
+            <p>你得糖尿病了吗？ · Sugar Tracker</p>
+            
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLang('zh')">中文</button>
+                <button class="lang-btn" onclick="switchLang('en')">English</button>
+            </div>
+        </div>
+        
+        <!-- 中文内容 -->
+        <div id="lang-zh" class="content">
+            <div class="section">
+                <h2>引言</h2>
+                <p>感谢您使用"你得糖尿病了吗？"（以下简称"本应用"）。本应用由个人开发者<strong>周炜峰</strong>（以下简称"我"或"开发者"）开发。我深知个人信息对您的重要性，并会尽全力保护您的个人信息安全可靠。</p>
+                <p>本隐私政策旨在向您清晰地说明本应用如何收集、使用、存储和保护您的个人信息。请您仔细阅读并充分理解本政策。</p>
+            </div>
+            
+            <div class="highlight">
+                <strong>核心原则：</strong> 本应用的所有数据均存储在您的设备本地，绝不收集任何个人信息，绝不上传至任何服务器。
+            </div>
+            
+            <div class="section">
+                <h2>一、信息收集和使用</h2>
+                <p><strong>本应用不收集任何个人信息。</strong></p>
+                <ul>
+                    <li>所有数据（包括饮食记录、糖分摄入量、健康目标、个人设置等）均仅存储在您的设备本地</li>
+                    <li>本应用不需要联网权限，所有功能在离线状态下均可使用</li>
+                    <li>本应用不会请求任何敏感权限（如通讯录、位置、相机等）</li>
+                    <li>本应用不使用任何分析工具或SDK来跟踪用户行为</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>二、数据存储</h2>
+                <ul>
+                    <li><strong>存储位置：</strong> 所有数据仅保存在您的设备内部存储中，使用Android系统提供的安全存储机制</li>
+                    <li><strong>数据导出：</strong> 您可以通过应用内的"导出数据"功能将数据导出为TXT或CSV文件，这些文件会保存在您设备的下载目录中</li>
+                    <li><strong>数据删除：</strong> 卸载应用或清除应用数据会永久删除所有本地记录，建议您提前备份重要数据</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>三、权限说明</h2>
+                <p>本应用不需要任何特殊权限。如果您使用的是Android 11及以上系统，应用可能会请求基本的存储权限用于导出数据，但您可以拒绝此权限，不影响核心功能使用。</p>
+            </div>
+            
+            <div class="section">
+                <h2>四、第三方服务</h2>
+                <p>本应用不使用任何第三方SDK、分析工具、广告服务或数据收集工具。您的数据不会与任何第三方共享。</p>
+            </div>
+            
+            <div class="section">
+                <h2>五、数据安全</h2>
+                <p>由于所有数据均存储在您的设备本地，数据安全完全由您设备的系统安全机制保障。建议您：</p>
+                <ul>
+                    <li>设置设备锁屏密码</li>
+                    <li>定期更新设备系统</li>
+                    <li>不从非官方渠道下载应用</li>
+                    <li>定期备份重要数据</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>六、未成年人保护</h2>
+                <p>本应用不会收集未成年人的任何信息。如您是未成年人，请在监护人指导下使用本应用。如监护人发现未成年人在未同意的情况下使用本应用，请通过下方联系方式联系我处理。</p>
+            </div>
+            
+            <div class="section">
+                <h2>七、隐私政策更新</h2>
+                <p>我可能会适时更新本隐私政策。更新时，会在应用内通过弹窗或公告方式通知您。重大变更会提供更显著的通知。建议您定期查看本页面了解最新政策。</p>
+            </div>
+            
+            <div class="section">
+                <h2>八、联系我们</h2>
+                <p>如果您对本隐私政策有任何疑问、意见或建议，请通过以下方式联系我：</p>
+                <ul>
+                    <li>开发者：周炜峰</li>
+                    <li>邮箱：<a href="mailto:zwfonline2023@gmail.com">zwfonline2023@gmail.com</a></li>
+                    <li>更新日期：2026年2月1日</li>
+                    <li>生效日期：2026年2月1日</li>
+                </ul>
+            </div>
+            
+            <div class="last-updated">
+                最后更新：2026年3月1日
+            </div>
+        </div>
+        
+        <!-- English Content -->
+        <div id="lang-en" class="content hidden">
+            <div class="section">
+                <h2>Introduction</h2>
+                <p>Thank you for using "Sugar Tracker" (hereinafter referred to as "this App"). This App is developed by individual developer <strong>Weifeng Zhou</strong> (hereinafter referred to as "I" or "Developer"). I understand the importance of your personal information and am committed to protecting it securely.</p>
+                <p>This Privacy Policy aims to clearly explain how this App collects, uses, stores, and protects your personal information. Please read this policy carefully.</p>
+            </div>
+            
+            <div class="highlight">
+                <strong>Core Principle:</strong> All data of this App is stored locally on your device. No personal information is collected, and nothing is uploaded to any server.
+            </div>
+            
+            <div class="section">
+                <h2>1. Information Collection and Use</h2>
+                <p><strong>This App does NOT collect any personal information.</strong></p>
+                <ul>
+                    <li>All data (including food records, sugar intake, health goals, personal settings) is stored only on your local device</li>
+                    <li>This App does not require internet permission - all features work offline</li>
+                    <li>This App does not request any sensitive permissions (contacts, location, camera, etc.)</li>
+                    <li>This App does not use any analytics tools or SDKs to track user behavior</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>2. Data Storage</h2>
+                <ul>
+                    <li><strong>Storage Location:</strong> All data is stored in your device's internal storage using Android's secure storage mechanisms</li>
+                    <li><strong>Data Export:</strong> You can export data as TXT or CSV files using the "Export Data" feature in the app. These files will be saved to your device's Downloads folder</li>
+                    <li><strong>Data Deletion:</strong> Uninstalling the app or clearing app data will permanently delete all local records. Please back up important data in advance</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>3. Permissions</h2>
+                <p>This App does not require any special permissions. If you're using Android 11+, the app may request basic storage permission for data export, but you can deny this permission without affecting core functionality.</p>
+            </div>
+            
+            <div class="section">
+                <h2>4. Third-Party Services</h2>
+                <p>This App does NOT use any third-party SDKs, analytics tools, advertising services, or data collection tools. Your data is never shared with any third parties.</p>
+            </div>
+            
+            <div class="section">
+                <h2>5. Data Security</h2>
+                <p>Since all data is stored locally on your device, data security is protected by your device's system security mechanisms. Recommendations:</p>
+                <ul>
+                    <li>Set a lock screen password</li>
+                    <li>Keep your device system updated</li>
+                    <li>Only download apps from official sources</li>
+                    <li>Regularly back up important data</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>6. Children's Privacy</h2>
+                <p>This App does not collect any information from children. If you are a minor, please use this App under parental guidance. If a parent/guardian discovers that a child is using this App without consent, please contact me using the information below.</p>
+            </div>
+            
+            <div class="section">
+                <h2>7. Policy Updates</h2>
+                <p>I may update this Privacy Policy from time to time. When updated, notifications will be provided through in-app popups or announcements. Significant changes will be highlighted. Please check this page periodically for the latest policy.</p>
+            </div>
+            
+            <div class="section">
+                <h2>8. Contact Me</h2>
+                <p>If you have any questions, comments, or suggestions regarding this Privacy Policy, please contact me:</p>
+                <ul>
+                    <li>Developer: Weifeng Zhou</li>
+                    <li>Email:<a href="mailto:zwfonline2023@gmail.com">zwfonline2023@gmail.com</a> </li>
+                    <li>Last Updated: Feb 1, 2026</li>
+                    <li>Effective Date: Feb 1, 2026</li>
+                </ul>
+            </div>
+            
+            <div class="last-updated">
+                Last Updated: Feb 1, 2026
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 周炜峰 · Weifeng Zhou · All Rights Reserved</p>
+            <p style="margin-top: 8px; font-size: 13px;">
+                <span class="badge">📱 本地存储 · Local Storage</span>
+                <span class="badge">🔒 无需联网 · No Internet</span>
+                <span class="badge">🛡️ 隐私保护 · Privacy Protected</span>
+            </p>
+            <p style="margin-top: 15px;">
+                <a href="#" onclick="switchLang('zh'); return false;">中文</a> · 
+                <a href="#" onclick="switchLang('en'); return false;">English</a>
+            </p>
+        </div>
+    </div>
+    
+    <script>
+        function switchLang(lang) {
+            const zhContent = document.getElementById('lang-zh');
+            const enContent = document.getElementById('lang-en');
+            const btns = document.querySelectorAll('.lang-btn');
+            
+            if (lang === 'zh') {
+                zhContent.classList.remove('hidden');
+                enContent.classList.add('hidden');
+                btns[0].classList.add('active');
+                btns[1].classList.remove('active');
+            } else {
+                zhContent.classList.add('hidden');
+                enContent.classList.remove('hidden');
+                btns[0].classList.remove('active');
+                btns[1].classList.add('active');
+            }
+        }
+        
+        // 自动检测浏览器语言
+        (function() {
+            const userLang = navigator.language || navigator.userLanguage;
+            if (userLang.startsWith('zh')) {
+                switchLang('zh');
+            } else {
+                switchLang('en');
+            }
+        })();
+    </script>
+</body>
+</html>
